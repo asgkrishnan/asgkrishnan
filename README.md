@@ -21,6 +21,14 @@
   </a>
 </p>
 
+<!-- Quick Navigation -->
+<p align="center">
+  <a href="#-about-me">About</a> ·
+  <a href="#-featured-live-3d--full-stack-builds">Projects</a> ·
+  <a href="#-tech-stack">Stack</a> ·
+  <a href="#-lets-build-something">Contact</a>
+</p>
+
 </div>
 
 ---
@@ -36,12 +44,90 @@ I'm **Krish (Gopalakrishnan A.S)** — Founder at **KRISH TechWorks**, crafting 
 
 ### 🚀 Featured Live 3D & Full-Stack Builds
 
-| Project | Highlights & Tech | Live Preview |
-| :--- | :--- | :--- |
-| **🏏 Yorker 360° Turf** | 3D arena (4-stage sky, Match Mode, clouds & birds), Firestore `slot_locks`, QR Gate Check-In, Monthly Player Ledger, EmailJS alerts | [**Booking ↗**](https://yorker-360-turf-booking.web.app/) · [**Admin ↗**](https://yorker-360-turf-admin.web.app/) |
-| **🚛 Sri Rajagopal Transport** | 5-act GSAP ScrollTrigger + Lenis + 60fps Canvas story (Reach-Stacker → Trailer Coupling → Curved Highway → 4-Way Fleet) | [**Live Demo ↗**](https://07-freight-scroll-story.asgkrishnan3.workers.dev/) |
-| **✨ Developer Portfolio** | Pixel-grid GSAP preloader, editorial typography, and interactive showcase | [**Portfolio ↗**](https://portfolio.asgkrishnan3.workers.dev/) |
-| **🎧 3D Product Scroll** | Scroll-scrubbed 3D product storytelling on Cloudflare Workers | [**Live Demo ↗**](https://02-scroll-3d-product.asgkrishnan3.workers.dev/) |
+<div align="center">
+<sub>👆 Click any preview to open the live site</sub>
+</div>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://yorker-360-turf-booking.web.app/">
+        <img src="assets/yorker-demo.gif" width="380" alt="Yorker 360 Turf 3D booking demo" />
+      </a>
+      <br /><b>🏏 Yorker 360° Turf</b>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://07-freight-scroll-story.asgkrishnan3.workers.dev/">
+        <img src="assets/freight-demo.gif" width="380" alt="Sri Rajagopal Transport scroll story demo" />
+      </a>
+      <br /><b>🚛 Sri Rajagopal Transport</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://portfolio.asgkrishnan3.workers.dev/">
+        <img src="assets/portfolio-demo.gif" width="380" alt="Developer portfolio preloader demo" />
+      </a>
+      <br /><b>✨ Developer Portfolio</b>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://02-scroll-3d-product.asgkrishnan3.workers.dev/">
+        <img src="assets/product-demo.gif" width="380" alt="3D product scroll demo" />
+      </a>
+      <br /><b>🎧 3D Product Scroll</b>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🏏 Yorker 360° Turf</b> — click for details</summary>
+
+<br />
+
+- 3D arena with a 4-stage sky, Match Mode, clouds and birds
+- Firestore `slot_locks` to prevent double bookings
+- QR gate check-in and a Monthly Player Ledger
+- EmailJS alerts
+
+[**Booking ↗**](https://yorker-360-turf-booking.web.app/) · [**Admin ↗**](https://yorker-360-turf-admin.web.app/)
+
+</details>
+
+<details>
+<summary><b>🚛 Sri Rajagopal Transport</b> — click for details</summary>
+
+<br />
+
+- 5-act GSAP ScrollTrigger + Lenis story at 60fps on Canvas
+- Reach-Stacker → Trailer Coupling → Curved Highway → 4-Way Fleet
+
+[**Live Demo ↗**](https://07-freight-scroll-story.asgkrishnan3.workers.dev/)
+
+</details>
+
+<details>
+<summary><b>✨ Developer Portfolio</b> — click for details</summary>
+
+<br />
+
+- Pixel-grid GSAP preloader
+- Editorial typography and an interactive showcase
+
+[**Portfolio ↗**](https://portfolio.asgkrishnan3.workers.dev/)
+
+</details>
+
+<details>
+<summary><b>🎧 3D Product Scroll</b> — click for details</summary>
+
+<br />
+
+- Scroll-scrubbed 3D product storytelling
+- Hosted on Cloudflare Workers
+
+[**Live Demo ↗**](https://02-scroll-3d-product.asgkrishnan3.workers.dev/)
+
+</details>
 
 ---
 
@@ -80,4 +166,16 @@ I'm **Krish (Gopalakrishnan A.S)** — Founder at **KRISH TechWorks**, crafting 
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/asgkrishnan/asgkrishnan/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/asgkrishnan/asgkrishnan/output/github-contribution-grid-snake-dark.svg" />
   </picture>
+</div>
+
+---
+
+### 💬 Let's Build Something
+
+<div align="center">
+
+[**💬 Say hi / Start a project**](https://github.com/asgkrishnan/asgkrishnan/issues/new?title=Hello+Krish&body=Tell+me+about+your+project)
+&nbsp;·&nbsp;
+[**📧 Email me**](mailto:asgkrishnan3@gmail.com)
+
 </div>

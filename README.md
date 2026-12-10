@@ -72,7 +72,7 @@ I'm **Krish (Gopalakrishnan A.S)** — Founder at **KRISH TechWorks**, crafting 
     </td>
     <td align="center" width="50%">
       <a href="https://02-scroll-3d-product.asgkrishnan3.workers.dev/">
-        <img src="assets/product-preview.png" width="380" alt="3D product scroll preview" />
+        <img src="assets/watch-hero.png" width="380" alt="3D product scroll preview" />
       </a>
       <br /><b>🎧 3D Product Scroll</b>
     </td>

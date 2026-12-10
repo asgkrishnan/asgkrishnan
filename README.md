@@ -52,13 +52,13 @@ I'm **Krish (Gopalakrishnan A.S)** — Founder at **KRISH TechWorks**, crafting 
   <tr>
     <td align="center" width="50%">
       <a href="https://yorker-360-turf-booking.web.app/">
-        <img src="assets/yorker-demo.gif" width="380" alt="Yorker 360 Turf 3D booking demo" />
+        <img src="assets/yorker-preview.png" width="380" alt="Yorker 360 Turf 3D booking preview" />
       </a>
       <br /><b>🏏 Yorker 360° Turf</b>
     </td>
     <td align="center" width="50%">
       <a href="https://07-freight-scroll-story.asgkrishnan3.workers.dev/">
-        <img src="assets/freight-demo.gif" width="380" alt="Sri Rajagopal Transport scroll story demo" />
+        <img src="assets/freight-preview.png" width="380" alt="Sri Rajagopal Transport scroll story preview" />
       </a>
       <br /><b>🚛 Sri Rajagopal Transport</b>
     </td>
@@ -66,13 +66,13 @@ I'm **Krish (Gopalakrishnan A.S)** — Founder at **KRISH TechWorks**, crafting 
   <tr>
     <td align="center" width="50%">
       <a href="https://portfolio.asgkrishnan3.workers.dev/">
-        <img src="assets/portfolio-demo.gif" width="380" alt="Developer portfolio preloader demo" />
+        <img src="assets/portfolio-preview.png" width="380" alt="Developer portfolio preview" />
       </a>
       <br /><b>✨ Developer Portfolio</b>
     </td>
     <td align="center" width="50%">
       <a href="https://02-scroll-3d-product.asgkrishnan3.workers.dev/">
-        <img src="assets/product-demo.gif" width="380" alt="3D product scroll demo" />
+        <img src="assets/product-preview.png" width="380" alt="3D product scroll preview" />
       </a>
       <br /><b>🎧 3D Product Scroll</b>
     </td>
